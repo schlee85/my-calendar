@@ -238,5 +238,6 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[EV] T라이트 우리카드', start: '2026-12-10', end: '2026-12-10' },
 		{ member: '승준', title: '[SR] 해외이용설정 화면 UI 변경', start: '2026-12-16', end: '2026-12-18' },
 		{ member: '회섭', title: '[EV] 우리V클럽 전용 헌트 슬로넴 전시', start: '2026-12-04', end: '2026-12-04' },
+		{ member: '회섭', title: '[SR] APP 메인 > 혜택 WON픽 배너', start: '2026-12-09', end: '2026-12-15' },
 	],
 };
