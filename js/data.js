@@ -239,5 +239,6 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[EV] 우리V클럽 전용 헌트 슬로넴 전시', start: '2026-12-04', end: '2026-12-04' },
 		{ member: '회섭', title: '[SR] APP 메인 > 혜택 WON픽 배너', start: '2026-12-09', end: '2026-12-15' },
 		{ member: '종민', title: '[SR] 카드신청 고객이해 확인 수집 팝업 개선', start: '2026-12-09', end: '2026-12-15' },
+		{ member: '용훈', title: '[SR] 카드이동서비스 신규 구축', start: '2026-12-17', end: '2026-12-24' },
 	],
 };
