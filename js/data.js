@@ -240,5 +240,6 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[SR] APP 메인 > 혜택 WON픽 배너', start: '2026-12-09', end: '2026-12-15' },
 		{ member: '종민', title: '[SR] 카드신청 고객이해 확인 수집 팝업 개선', start: '2026-12-09', end: '2026-12-15' },
 		{ member: '용훈', title: '[SR] 카드이동서비스 신규 구축', start: '2026-12-17', end: '2026-12-24' },
+		{ member: '회섭', title: '[CD] KT스카이라이프 우리카드', start: '2026-12-03', end: '2026-12-04' },
 	],
 };
