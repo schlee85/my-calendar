@@ -243,5 +243,6 @@ const CALENDAR_DATA = {
 		{ member: '용훈', title: '[SR] 스탭챌린지 개인정보수집동의', start: '2026-12-08', end: '2026-12-09' },
 		{ member: '용수', title: '[EV] 27년 우리V클럽 로열티', start: '2026-12-08', end: '2026-12-08' },
 		{ member: '용수', title: '[EV] 로열티크룹 전용 무이자할부', start: '2026-12-08', end: '2026-12-08' },
+		{ member: '회섭', title: '[SR] 접근성 조치', start: '2026-12-07', end: '2026-12-24' },
 	],
 };
