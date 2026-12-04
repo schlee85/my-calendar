@@ -245,5 +245,6 @@ const CALENDAR_DATA = {
 		{ member: '용수', title: '[EV] 로열티크룹 전용 무이자할부', start: '2026-12-08', end: '2026-12-08' },
 		{ member: '회섭', title: '[SR] 접근성 조치', start: '2026-12-07', end: '2026-12-11' },
 		{ member: '용수', title: '[SR] 오토카드할부 신청 완료 페이지 개선', start: '2026-12-10', end: '2026-12-14' },
+		{ member: '용수', title: '[SR] 27년 우리V클럽 정기선정', start: '2026-12-16', end: '2026-12-21' },
 	],
 };
