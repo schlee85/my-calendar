@@ -246,5 +246,6 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[SR] 접근성 조치', start: '2026-12-07', end: '2026-12-11' },
 		{ member: '용수', title: '[SR] 오토카드할부 신청 완료 페이지 개선', start: '2026-12-10', end: '2026-12-14' },
 		{ member: '용수', title: '[SR] 27년 우리V클럽 정기선정', start: '2026-12-16', end: '2026-12-21' },
+		{ member: '회섭', title: '[SR] 카드론 이용동의 프로세스 개선', start: '2026-12-14', end: '2026-12-16' },
 	],
 };
