@@ -49,12 +49,13 @@ function memosForDate(dateObj) {
 	return memoSchedule.filter((m) => dateObj >= m.start && dateObj <= m.end);
 }
 
+// 평일 = 월~금 중 공휴일이 아닌 날
 function isWeekday(d) {
 	const dow = d.getDay();
-	return dow !== 0 && dow !== 6;
+	return dow !== 0 && dow !== 6 && !KR_HOLIDAYS[dateKey(d)];
 }
 
-// 평일(월~금)만 세어 (n/전체) 형식으로 표시. 주말 날짜는 일차 없이 문구만 표시
+// 평일(주말·공휴일 제외)만 세어 (n/전체) 형식으로 표시. 주말·공휴일 날짜는 일차 없이 문구만 표시
 function weekdayCount(from, to) {
 	let n = 0;
 	for (let d = new Date(from); d <= to; d.setDate(d.getDate() + 1)) {
