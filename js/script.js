@@ -49,10 +49,24 @@ function memosForDate(dateObj) {
 	return memoSchedule.filter((m) => dateObj >= m.start && dateObj <= m.end);
 }
 
+function isWeekday(d) {
+	const dow = d.getDay();
+	return dow !== 0 && dow !== 6;
+}
+
+// 평일(월~금)만 세어 (n/전체) 형식으로 표시. 주말 날짜는 일차 없이 문구만 표시
+function weekdayCount(from, to) {
+	let n = 0;
+	for (let d = new Date(from); d <= to; d.setDate(d.getDate() + 1)) {
+		if (isWeekday(d)) n++;
+	}
+	return n;
+}
+
 function memoLabel(m, dateObj) {
-	const totalDays = Math.round((m.end - m.start) / 86400000) + 1;
-	if (totalDays <= 1) return m.text;
-	const dayNum = Math.round((dateObj - m.start) / 86400000) + 1;
+	const totalDays = weekdayCount(m.start, m.end);
+	if (totalDays <= 1 || !isWeekday(dateObj)) return m.text;
+	const dayNum = weekdayCount(m.start, dateObj);
 	return `${m.text} (${dayNum}/${totalDays})`;
 }
 
