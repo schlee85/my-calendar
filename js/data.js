@@ -251,5 +251,6 @@ const CALENDAR_DATA = {
 		{ member: '용수', title: '[EV] 소피텔 페메종 호텔 뷔페 할인', start: '2026-12-10', end: '2026-12-10' },
 		{ member: '용수', title: '[SR] 혜택 메인 내 진행중인 이벤트', start: '2026-12-09', end: '2026-12-15' },
 		{ member: '종민', title: '[SR] 금융감독원 개선 요청안', start: '2026-12-14', end: '2026-12-15' },
+		{ member: '회섭', title: '[EV] 삼성월렛 우리카드', start: '2026-12-11', end: '2026-12-11' },
 	],
 };
