@@ -253,5 +253,6 @@ const CALENDAR_DATA = {
 		{ member: '종민', title: '[SR] 금융감독원 개선 요청안', start: '2026-12-14', end: '2026-12-15' },
 		{ member: '회섭', title: '[EV] 삼성월렛 우리카드', start: '2026-12-11', end: '2026-12-11' },
 		{ member: '회섭', title: '[CD] 삼성AI구독 Platinum 우리카드', start: '2026-12-15', end: '2026-12-16' },
+		{ member: '용훈', title: '[SR] 소비홈 서포트', start: '2026-12-08', end: '2026-12-11' },
 	],
 };
