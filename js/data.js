@@ -257,5 +257,6 @@ const CALENDAR_DATA = {
 		{ member: '종민', title: '[CD] 카드의정석2 GLOBAL', start: '2026-12-16', end: '2026-12-18' },
 		{ member: '승준', title: '[EV] 주말 취급액 증대 파일럿', start: '2026-12-17', end: '2026-12-17' },
 		{ member: '회섭', title: '[CD] 카드의정석2 e하이패스', start: '2026-12-14', end: '2026-12-15' },
+		{ member: '종민', title: '[EV] 갤러리아 카드', start: '2026-12-16', end: '2026-12-16' },
 	],
 };
