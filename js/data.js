@@ -255,5 +255,6 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[CD] 삼성AI구독 Platinum 우리카드', start: '2026-12-15', end: '2026-12-16' },
 		{ member: '용훈', title: '[SR] 소비홈 서포트', start: '2026-12-08', end: '2026-12-11' },
 		{ member: '종민', title: '[CD] 카드의정석2 GLOBAL', start: '2026-12-16', end: '2026-12-18' },
+		{ member: '승준', title: '[EV] 주말 취급액 증대 파일럿', start: '2026-12-17', end: '2026-12-17' },
 	],
 };
