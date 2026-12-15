@@ -238,7 +238,7 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[EV] 우리V클럽 전용 헌트 슬로넴 전시', start: '2026-12-04', end: '2026-12-04' },
 		{ member: '용수', title: '[SR] APP 메인 > 혜택 WON픽 배너', start: '2026-12-09', end: '2026-12-15' },
 		{ member: '종민', title: '[SR] 카드신청 고객이해 확인 수집 팝업 개선', start: '2026-12-09', end: '2026-12-15' },
-		{ member: '용훈', title: '[SR] 카드이동서비스 신규 구축', start: '2026-12-17', end: '2026-12-24' },
+		{ member: '승준', title: '[SR] 카드이동서비스 신규 구축', start: '2027-01-12', end: '2027-01-19' },
 		{ member: '회섭', title: '[CD] KT스카이라이프 우리카드', start: '2026-12-03', end: '2026-12-04' },
 		{ member: '용훈', title: '[SR] 스탭챌린지 개인정보수집동의', start: '2026-12-08', end: '2026-12-09' },
 		{ member: '용수', title: '[EV] 27년 우리V클럽 로열티', start: '2026-12-08', end: '2026-12-08' },
