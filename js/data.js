@@ -268,5 +268,6 @@ const CALENDAR_DATA = {
 		{ member: '승준', title: '[EV] 공항라운지 30% 할인', start: '2026-12-22', end: '2026-12-22' },
 		{ member: '승준', title: '[EV] 공항리무진 3천원 할인', start: '2026-12-22', end: '2026-12-22' },
 		{ member: '승준', title: '[EV] 해외여행자보험 10%할인', start: '2026-12-22', end: '2026-12-22' },
+		{ member: '미정', title: '[SR] 마이메인 공지배너', start: '2026-12-30', end: '2027-01-05' },
 	],
 };
