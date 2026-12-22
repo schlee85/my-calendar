@@ -277,5 +277,6 @@ const CALENDAR_DATA = {
 		{ member: '종민', title: '[CD] 세라잼 Platinum 우리카드', start: '2026-12-24', end: '2026-12-28' },
 		{ member: '승준', title: '[EV] 생활 자동납부 모아모아 캐시백', start: '2026-12-29', end: '2026-12-29' },
 		{ member: '승준', title: '[EV] 아파트관리비 자동납부 이벤트', start: '2026-12-29', end: '2026-12-29' },
+		{ member: '용훈', title: '[EV] 우리카드 삼성월렛 해외 프로모션', start: '2026-12-28', end: '2026-12-28' },
 	],
 };
