@@ -274,5 +274,6 @@ const CALENDAR_DATA = {
 		{ member: '용수', title: '[EV] 2027년 우리V클럽 등급 안내', start: '2026-12-24', end: '2026-12-24' },
 		{ member: '용수', title: '[EV] 배민클럽우리카드 티징이벤트', start: '2026-12-28', end: '2026-12-28' },
 		{ member: '용수', title: '[EV] 배민클럽우리카드 기본이벤트', start: '2026-12-29', end: '2026-12-29' },
+		{ member: '종민', title: '[CD] 세라잼 Platinum 우리카드', start: '2026-12-24', end: '2026-12-28' },
 	],
 };
