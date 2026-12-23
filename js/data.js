@@ -282,5 +282,6 @@ const CALENDAR_DATA = {
 		{ member: '용수', title: '[SR] the OPUS black 카드발급 구분 개선', start: '2027-01-08', end: '2027-01-14' },
 		{ member: '회섭', title: '[SR] 접근성 2차 예정', start: '2027-01-11', end: '2027-01-15' },
 		{ member: '용훈', title: '[SR] 비대면 예상한도 사전조회 서비스', start: '2026-12-23', end: '2026-12-24' },
+		{ member: '종민', title: '[EV] 위비트래블 1월 해외 프로모션', start: '2026-12-29', end: '2026-12-29' },
 	],
 };
