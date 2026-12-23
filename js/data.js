@@ -279,5 +279,6 @@ const CALENDAR_DATA = {
 		{ member: '용훈', title: '[EV] 우리카드 삼성월렛 해외 프로모션', start: '2026-12-28', end: '2026-12-28' },
 		{ member: '용훈', title: '[SR] 종합소득세 UXUI 개선', start: '2027-01-07', end: '2027-01-11' },
 		{ member: '용훈', title: '[CD] 카드의정석2 e하이패스 화면', start: '2026-12-29', end: '2026-12-29' },
+		{ member: '용수', title: '[SR] the OPUS black 카드발급 구분 개선', start: '2027-01-08', end: '2027-01-14' },
 	],
 };
