@@ -287,5 +287,7 @@ const CALENDAR_DATA = {
 		{ member: '승준', title: '[EV] 워크인 페이지 우리카드 이용유도', start: '2026-12-29', end: '2026-12-29' },
 		{ member: '용수', title: '[EV] 카디프 대출안심보험', start: '2026-12-29', end: '2026-12-29' },
 		{ member: '용수', title: '[SR] 장기 할부전환내역 수정', start: '2027-01-05', end: '2027-01-07' },
+		{ member: '종민', title: '[EV] SK 주유 400 우리카드 이벤트', start: '2026-12-29', end: '2026-12-29' },
+		{ member: '종민', title: '[EV] S-OIL 주유 400 우리카드 이벤트', start: '2026-12-29', end: '2026-12-29' },
 	],
 };
