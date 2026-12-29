@@ -291,5 +291,6 @@ const CALENDAR_DATA = {
 		{ member: '종민', title: '[EV] S-OIL 주유 400 우리카드 이벤트', start: '2026-12-29', end: '2026-12-29' },
 		{ member: '승준', title: '[EV] 공항 식당, 카페 10% 할인', start: '2026-12-31', end: '2026-12-31' },
 		{ member: '용수', title: '[CD] U+X 라이트할부 우리카드', start: '2027-01-07', end: '2027-01-08' },
+		{ member: '용수', title: '[SR] 전체메뉴 수정', start: '2027-01-25', end: '2027-02-05' },
 	],
 };
