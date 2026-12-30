@@ -294,5 +294,7 @@ const CALENDAR_DATA = {
 		{ member: '용수', title: '[SR] 전체메뉴 수정', start: '2027-01-25', end: '2027-02-05' },
 		{ member: '용훈', title: '[EV] 모두의충전 우리카드 이벤트', start: '2027-01-06', end: '2027-01-06' },
 		{ member: '용훈', title: '[EV] 한샘 우리카드 이벤트', start: '2027-01-06', end: '2027-01-06' },
+		{ member: '종민', title: '[SR] 금융사고 신속 대응 App/Web 메뉴 추가', start: '2027-01-11', end: '2027-01-12' },
+		{ member: '용수', title: '[SR] 카드신청 내 현금인출기능 UI 개선', start: '2027-01-13', end: '2027-01-15' },
 	],
 };
