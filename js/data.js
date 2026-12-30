@@ -298,5 +298,7 @@ const CALENDAR_DATA = {
 		{ member: '용수', title: '[SR] 카드신청 내 현금인출기능 UI 개선', start: '2027-01-13', end: '2027-01-15' },
 		{ member: '회섭', title: '[SR] Card apply for foreigners 개편', start: '2027-01-18', end: '2027-01-29' },
 		{ member: '종민', title: '[SR] 모바일브랜치(다국어) 서포트', start: '2027-01-18', end: '2027-01-29' },
+		{ member: '승준', title: '[SR] 항공마일리지 카드 3종 추천 GEO', start: '2027-01-27', end: '2027-02-05' },
+		{ member: '회섭', title: '[EV] 27년 신년 다이소 프로모션', start: '2027-01-06', end: '2027-01-06' },
 	],
 };
