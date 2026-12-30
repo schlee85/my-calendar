@@ -297,5 +297,6 @@ const CALENDAR_DATA = {
 		{ member: '종민', title: '[SR] 금융사고 신속 대응 App/Web 메뉴 추가', start: '2027-01-11', end: '2027-01-12' },
 		{ member: '용수', title: '[SR] 카드신청 내 현금인출기능 UI 개선', start: '2027-01-13', end: '2027-01-15' },
 		{ member: '회섭', title: '[SR] Card apply for foreigners 개편', start: '2027-01-18', end: '2027-01-29' },
+		{ member: '종민', title: '[SR] 모바일브랜치(다국어) 서포트', start: '2027-01-18', end: '2027-01-29' },
 	],
 };
