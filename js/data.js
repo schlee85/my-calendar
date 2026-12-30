@@ -258,7 +258,7 @@ const CALENDAR_DATA = {
 		{ member: '회섭', title: '[CD] 카드의정석2 e하이패스', start: '2026-12-14', end: '2026-12-15' },
 		{ member: '종민', title: '[EV] 갤러리아 카드', start: '2026-12-16', end: '2026-12-16' },
 		{ member: '회섭', title: '[SR] 마이페이지 카드플레이트 - 수정', start: '2026-12-16', end: '2026-12-18' },
-		{ member: '회섭', title: '[SR] Card apply for foreigners 개편', start: '2027-01-04', end: '2027-01-08' },
+		{ member: '회섭', title: '[SR] Card apply for foreigners 개편 - 선착수', start: '2027-01-04', end: '2027-01-08' },
 		{ member: '종민', title: '[SR] 외국인 보증금 카드신청 다국어 개발', start: '2026-12-30', end: '2027-01-07' },
 		{ member: '승준', title: '[SR] 금소법 계약내용 안내 페이지', start: '2026-12-23', end: '2026-12-24' },
 		{ member: '승준', title: '[SR] 국문(내국인) 카드QR 랜딩페이지', start: '2027-01-12', end: '2027-01-26' },
@@ -296,5 +296,6 @@ const CALENDAR_DATA = {
 		{ member: '용훈', title: '[EV] 한샘 우리카드 이벤트', start: '2027-01-06', end: '2027-01-06' },
 		{ member: '종민', title: '[SR] 금융사고 신속 대응 App/Web 메뉴 추가', start: '2027-01-11', end: '2027-01-12' },
 		{ member: '용수', title: '[SR] 카드신청 내 현금인출기능 UI 개선', start: '2027-01-13', end: '2027-01-15' },
+		{ member: '회섭', title: '[SR] Card apply for foreigners 개편', start: '2027-01-18', end: '2027-01-29' },
 	],
 };
